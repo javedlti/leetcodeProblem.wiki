@@ -12,3 +12,7 @@ A Utopian Tree sapling with a height of 1 meter is planted at the onset of sprin
 A child is playing a cloud hopping game. In this game, there are sequentially numbered clouds that can be thunderheads or cumulus clouds. The character must jump from cloud to cloud until it reaches the start again.
 
 ***
+**#4 Simple Array Sum**
+Given an array of integers, find the sum of its elements.
+
+***
